@@ -1,0 +1,7 @@
+{
+  "name": "SMS Fraud Analyzer",
+  "description": "A high-end AI-powered tool to detect SMS phishing, fraud, and scam links using Google Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

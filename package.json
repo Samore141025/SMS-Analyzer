@@ -1,0 +1,25 @@
+
+{
+  "name": "sms-fraud-analyzer",
+  "version": "1.1.0",
+  "description": "High-end AI-powered SMS phishing and fraud detection suite using Google Gemini.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve ."
+  },
+  "keywords": [
+    "security",
+    "ai",
+    "gemini",
+    "phishing-detection",
+    "sms-fraud",
+    "cyber-forensics"
+  ],
+  "author": "SMS Fraud Analyzer Team",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
